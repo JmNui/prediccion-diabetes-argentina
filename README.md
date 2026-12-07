@@ -62,12 +62,17 @@ El objetivo final es construir modelos capaces de clasificar o estimar la probab
 ```bash
 git clone https://github.com/JmNui/prediccion-diabetes-argentina.git
 cd prediccion-diabetes-argentina
-2. Crear entorno e instalar dependencias
+````
+
+### 2. Crear entorno e instalar dependencias
+
+```bash
 python -m venv venv
 source venv/bin/activate      # En Windows: venv\Scripts\activate
-
 pip install -r requirements.txt
-3. Ejecutar los notebooks
+````
+
+### 3. Ejecutar los notebooks
 Abre los notebooks en orden con Jupyter o VS Code:
 jupyter notebook
 Sigue la secuencia:
@@ -75,26 +80,21 @@ Sigue la secuencia:
 2. 02_visualizaciones.ipynb
 3. 03_entrenamiento_modelos.ipynb
 4. 04_evaluacion_interpretacion.ipynb
-🛠️ Tecnologías utilizadas
+## 🛠️ Tecnologías utilizadas
 - Lenguaje: Python 3
 - Análisis de datos: pandas, numpy
 - Visualización: matplotlib, seaborn, plotly
 - Machine Learning: scikit-learn
 - Entorno: Jupyter Notebook, VS Code
-📈 Resultados principales
-(Completa esta sección una vez que tengas los resultados de tus modelos)
-Métrica	Modelo A	Modelo B
-Accuracy	—	—
-Precisión	—	—
-Recall	—	—
-F1-Score	—	—
-AUC-ROC	—	—
-Variables más importantes: (ej. edad, IMC, presión arterial, actividad física...)
-📄 Licencia
+## 📈 Resultados principales
+
+
+Variables más importantes: 
+## 📄 Licencia
 Este proyecto está bajo la licencia MIT.
-✍️ Atribución
+## ✍️ Atribución
 Proyecto realizado bajo la mentoría de Ignacio Tumas dentro del programa Diplodatos 2026.
 El código y la estructura del repositorio son obra propia.
-📬 Contacto
+## 📬 Contacto
 - LinkedIn: https://www.linkedin.com/in/jmnuin/
 - GitHub: https://github.com/JmNui
